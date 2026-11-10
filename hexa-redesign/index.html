@@ -16,10 +16,10 @@
   }
   h1 { font-size: 1.4rem; font-weight: 650; margin: 0 0 8px; color: #f3d36a; }
   h2 { font-size: 1.05rem; font-weight: 600; margin: 28px 0 8px; color: #d8d8e6; }
-  p, figcaption { color: #c5c5d4; }
-  .lead { margin: 0 0 20px; }
+  p, figcaption, li { color: #c5c5d4; }
+  .lead { margin: 0 0 16px; }
   figure { margin: 0 0 20px; }
-  img {
+  img, video {
     display: block;
     width: 100%;
     height: auto;
@@ -28,23 +28,59 @@
   }
   figcaption { font-size: 0.9rem; margin-top: 6px; }
   a { color: #8ec8ff; }
+  ul { padding-left: 1.2em; margin: 0 0 16px; }
+  li { margin: 0.3em 0; }
 </style>
 </head>
 <body>
   <h1>Hexa Dragmar redesign mockup</h1>
-  <p class="lead">Current versus proposed. Floor contrast rises from 1.20 to 3.63 for the body and from 2.50 to 11.09 for the limbs.</p>
-  <p><a href="before_vs_after_4x.png">Direct link to the raw 4× PNG</a></p>
 
-  <h2>Color</h2>
+  <h2>Rev 3</h2>
+  <p class="lead">Smoother wings, more color, and the five edge heads finally read as evil versions of the heroes. Floor contrast stays 3.63:1 for the body and at least 11.59:1 for each limb fill.</p>
+
   <figure>
-    <img src="img/before_vs_after_4x.png" alt="Hexa Dragmar current versus proposed, 4x color" width="1288" height="1786">
-    <figcaption>Current versus proposed. Floor contrast 1.20 to 3.63 for the body, 2.50 to 11.09 for the limbs.</figcaption>
+    <img src="img/rev1_rev2_rev3.png" alt="Rev 1, rev 2, and rev 3 side by side" width="1600" height="1485">
+    <figcaption>Rev 1 (beta36), rev 2, and rev 3. Wings use a two-tone membrane with bone spars and cleaner stair-steps. Horns and talons are gold. Each limb wears that hero’s accent.</figcaption>
+  </figure>
+  <p><a href="rev1_rev2_rev3_4x.png">Direct link to the raw 4× rev 1 / 2 / 3 sheet</a></p>
+
+  <figure>
+    <img src="img/rev1_rev2_rev3_grayscale.png" alt="Rev 1, rev 2, and rev 3 in grayscale" width="1600" height="1485">
+    <figcaption>The same sheet in grayscale. Floor, body, and limbs stay in distinct luminance bands.</figcaption>
   </figure>
 
-  <h2>Grayscale</h2>
+  <h2>The five evil-hero limbs</h2>
+  <ul>
+    <li>Wolfkin — corrupts Wolfkin. Mirrors Dire Fang and Alpha Howl. Tell: recoils back and bares its fangs in a bright tan flash before snapping forward to unleash an 8-way ring burst.</li>
+    <li>Sauran — corrupts Sauran. Mirrors Longtail and Stoneskin. Tell: unhinges its horned drake jaw with an emerald flash, then hunkers down as a stone-tinted rim hardens across the boss's scales.</li>
+    <li>Corvin — corrupts Corvin. Mirrors Featherbarb and Raven Mark. Tell: cocks its crested raven head and flares violet while locking a pulsing target reticle directly onto the hero before three bolts converge.</li>
+    <li>Picsean — corrupts Picsean. Mirrors Bubble Stream and Undertow. Tell: flares its cyan gill frills and opens its round siphon maw to form four slow water orbs that descend as a four-lane bubble wall.</li>
+    <li>Vespine — corrupts Vespine. Mirrors Stinger and Swarm. Tell: buzzes in rapid vertical stabs with amber mandibles spread and stinger extended as six bolts spawn in a clockwise spiral around its crown.</li>
+  </ul>
+
+  <h2>Animated cycle</h2>
+  <p>Eight seconds at 12 fps, 4×. The spotlight walks through all five signatures: Howl, Stoneskin, Raven Mark, Undertow, Swarm. Other heads keep a 1-pixel idle bob.</p>
   <figure>
-    <img src="img/before_vs_after_4x_grayscale.png" alt="Hexa Dragmar current versus proposed, 4x grayscale" width="1288" height="1786">
-    <figcaption>Same sheet in grayscale, so the floor, body, and limb luminance bands are easier to compare.</figcaption>
+    <video controls autoplay loop muted playsinline poster="img/rev1_rev2_rev3.png" width="640" height="576">
+      <source src="hexa_rev3_cycle_4x.mp4" type="video/mp4">
+    </video>
+    <figcaption>If the video does not play, use the <a href="hexa_rev3_cycle_4x.gif">GIF</a> or the <a href="hexa_rev3_cycle_4x.mp4">direct MP4</a>.</figcaption>
+  </figure>
+  <figure>
+    <img src="hexa_rev3_cycle_4x.gif" alt="Eight-second animation of the five evil-hero limb attacks" width="640" height="576">
+    <figcaption>GIF of the same cycle.</figcaption>
+  </figure>
+
+  <h2>Rev 2 (kept for comparison)</h2>
+  <p>Current versus proposed. Floor contrast rises from 1.20 to 3.63 for the body and from 2.50 to 11.09 for the limbs. Rev 2 still used one shared pale head palette, which is why the five edge entities were hard to read.</p>
+  <p><a href="before_vs_after_4x.png">Direct link to the raw rev-2 4× PNG</a></p>
+  <figure>
+    <img src="img/before_vs_after_4x.png" alt="Hexa Dragmar rev 2, current versus proposed, 4x color" width="1288" height="1786">
+    <figcaption>Rev 2 color sheet.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/before_vs_after_4x_grayscale.png" alt="Hexa Dragmar rev 2, current versus proposed, 4x grayscale" width="1288" height="1786">
+    <figcaption>Rev 2 grayscale sheet.</figcaption>
   </figure>
 </body>
 </html>
