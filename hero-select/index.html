@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quintra hero select restyle</title>
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0;
+    background: #0b1020;
+    color: #e8e8ef;
+    font: 16px/1.45 system-ui, sans-serif;
+    padding: 16px 16px 48px;
+    max-width: 960px;
+    margin-inline: auto;
+  }
+  h1 { font-size: 1.4rem; font-weight: 650; margin: 0 0 8px; color: #f3d36a; }
+  h2 { font-size: 1.05rem; font-weight: 600; margin: 28px 0 8px; color: #d8d8e6; }
+  p, figcaption { color: #c5c5d4; }
+  .lead { margin: 0 0 20px; }
+  figure { margin: 0 0 20px; }
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #080c18;
+    border-radius: 6px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+  }
+  .grid figure { margin: 0; }
+  figcaption { font-size: 0.9rem; margin-top: 6px; }
+  ul { padding-left: 1.2em; margin: 0 0 20px; }
+  li { margin: 0.25em 0; }
+</style>
+</head>
+<body>
+  <h1>Quintra hero select restyle</h1>
+  <p class="lead">CLASS_SELECT is no longer a wall of white text. Labels are gold, the selected name and role use that hero’s accent, stats sit on one compact row, and the Easy / A / B prompts are dim lavender.</p>
+  <ul>
+    <li>Gold labels (ROLE, A, B, TRAIT, HP, MP, AT, DF, SP)</li>
+    <li>Hero accent on the selected name and the role line</li>
+    <li>Compact stat row, with blank lines above and below it</li>
+    <li>Copy fixes: Corvin “MARK RAVEN DIVES”, Picsean “FAST MP REGEN”, Vespine “ELEMENT POWER”</li>
+  </ul>
+
+  <h2>Before and after</h2>
+  <figure>
+    <img src="img/before_after.png" alt="Five heroes before on top, restyled pages below" width="1600" height="604">
+    <figcaption>PyBoy, 4×. Top row is the old all-white page; bottom row is the restyle for Wolfkin, Sauran, Corvin, Picsean, and Vespine.</figcaption>
+  </figure>
+
+  <h2>MiSTer hardware, after</h2>
+  <p>Cold-booted on rivalmage. Colors held: gold labels, accent name and role, white values, lavender prompts. No dropped palettes.</p>
+  <div class="grid">
+    <figure>
+      <img src="img/hw_wolfkin.png" alt="Wolfkin class select on MiSTer" width="640" height="576">
+      <figcaption>Wolfkin — tan accent on the name and BLADE FIGHTER.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/hw_sauran.png" alt="Sauran class select on MiSTer" width="640" height="576">
+      <figcaption>Sauran — green accent, compact HP16 MP3 AT2 DF2 SP5.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/hw_corvin.png" alt="Corvin class select on MiSTer" width="640" height="576">
+      <figcaption>Corvin — violet accent. Copy fix: B MARK RAVEN DIVES.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/hw_picsean.png" alt="Picsean class select on MiSTer" width="640" height="576">
+      <figcaption>Picsean — cyan accent. Copy fix: TRAIT FAST MP REGEN. Stat line HP14MP10 fits 20 columns.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/hw_vespine.png" alt="Vespine class select on MiSTer" width="640" height="576">
+      <figcaption>Vespine — orange accent, distinct from the gold labels. Copy fix: TRAIT ELEMENT POWER.</figcaption>
+    </figure>
+  </div>
+</body>
+</html>
