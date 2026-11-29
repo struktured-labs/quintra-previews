@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quintra #176 mastery pips</title>
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0 auto;
+    background: #0b1020;
+    color: #e8e8ef;
+    font: 16px/1.45 system-ui, sans-serif;
+    padding: 16px 16px 48px;
+    max-width: 960px;
+  }
+  h1 { font-size: 1.35rem; font-weight: 650; margin: 0 0 8px; color: #f3d36a; }
+  h2 { font-size: 1.05rem; font-weight: 600; margin: 28px 0 8px; color: #d8d8e6; }
+  p, figcaption { color: #c5c5d4; }
+  .lead { margin: 0 0 16px; }
+  figure { margin: 0 0 20px; }
+  img {
+    display: block;
+    height: auto;
+    background: #080c18;
+    border-radius: 6px;
+    image-rendering: pixelated;
+  }
+  img.full { width: 100%; max-width: 640px; }
+  img.strip { width: 100%; max-width: 720px; }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+  figcaption { font-size: 0.9rem; margin-top: 6px; }
+  ul { padding-left: 1.2em; margin: 0 0 16px; }
+  li { margin: 0.3em 0; }
+  a { color: #f3d36a; }
+  .note { font-size: 0.9rem; color: #9aa0b5; }
+</style>
+</head>
+<body>
+  <h1>Quintra #176 · max-Will mastery pips</h1>
+  <p class="lead">Picsean, live headless PyBoy. The 4-pip strip sits in window column 11, right after the orange B, and uses the Will-purple palette. A gold box marks that cell. Each pip is a 3×3 block inside one 8×8 tile.</p>
+
+  <h2>Pips fill in, L1 to L4</h2>
+  <figure>
+    <img class="strip" src="img/pips-progression.png" alt="Four HUD close-ups: one, two, three, then four purple pips" width="456" height="256">
+    <figcaption>Live cap-up redraws. L1 is one pip in the top-left; L4 is a 2×2 grid. The purple 0 and bars to the right are current Will charge, not mastery.</figcaption>
+  </figure>
+
+  <h2>Compared with main and the #161 digit</h2>
+  <figure>
+    <img class="strip" src="img/compare.png" alt="Main B icon, number 1 stand-in, one pip, four pips" width="416" height="352">
+    <figcaption>Current main still shows the B-item icon in that cell. PR #161 (this PR’s unmerged base) puts an orange digit 1–4 there as a stand-in. #176 replaces the digit with pips, so the B icon stays gone.</figcaption>
+  </figure>
+
+  <h2>Full HUD, 6×</h2>
+  <div class="grid">
+    <figure>
+      <img class="full" src="img/pips-l1-hud.png" alt="L1 HUD, one pip" width="960" height="96">
+      <figcaption>L1 · 1 pip</figcaption>
+    </figure>
+    <figure>
+      <img class="full" src="img/pips-l2-hud.png" alt="L2 HUD, two pips" width="960" height="96">
+      <figcaption>L2 · 2 pips</figcaption>
+    </figure>
+    <figure>
+      <img class="full" src="img/pips-l3-hud.png" alt="L3 HUD, three pips" width="960" height="96">
+      <figcaption>L3 · 3 pips</figcaption>
+    </figure>
+    <figure>
+      <img class="full" src="img/pips-l4-hud.png" alt="L4 HUD, four pips" width="960" height="96">
+      <figcaption>L4 · 4 pips</figcaption>
+    </figure>
+  </div>
+
+  <h2>Full screen, 4×</h2>
+  <div class="grid">
+    <figure>
+      <img class="full" src="img/pips-l1-screen.png" alt="L1 full screen" width="640" height="576">
+      <figcaption>L1</figcaption>
+    </figure>
+    <figure>
+      <img class="full" src="img/pips-l2-screen.png" alt="L2 full screen" width="640" height="576">
+      <figcaption>L2</figcaption>
+    </figure>
+    <figure>
+      <img class="full" src="img/pips-l3-screen.png" alt="L3 full screen" width="640" height="576">
+      <figcaption>L3</figcaption>
+    </figure>
+    <figure>
+      <img class="full" src="img/pips-l4-screen.png" alt="L4 full screen" width="640" height="576">
+      <figcaption>L4</figcaption>
+    </figure>
+  </div>
+
+  <h2>What to look for</h2>
+  <ul>
+    <li>The pips are small: 3×3 pixels each, with a 1-pixel gap, packed into one tile. L1 is easy to miss without the gold box; L4 reads clearly as a little window.</li>
+    <li>Color is Will purple (palette 5). The #161 digit was ordinary orange HUD text (palette 7), same as the B letter.</li>
+    <li>Column 11 used to be the B-item icon (still is on main). Both #161 and #176 overwrite that icon; the orange B letter stays.</li>
+    <li>No broken glyphs or palette flicker on the pip strip itself in these shots. L2/L3 MP shows 9 because the cap-up used a B spell; that is not a pip bug.</li>
+  </ul>
+  <p class="note">Built from PR #176 head <code>9980a359</code>. Main comparison is <code>35cc93d1</code> (after #261). Digit comparison is #161 / <code>b7e2b12b</code>, L1 only (a live boot). Public preview.</p>
+</body>
+</html>
